@@ -1,0 +1,5 @@
+pytest-homeassistant-custom-component==0.13.375
+# Bluetooth pins follow homeassistant==2026.10.4 (package_constraints.txt): unpinned,
+# pip picks newer versions that the test plugin does not support.
+habluetooth==7.1.2
+bluetooth-auto-recovery==1.6.4

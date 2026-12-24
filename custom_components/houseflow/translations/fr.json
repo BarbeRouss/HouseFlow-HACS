@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connexion à HouseFlow",
+        "description": "Saisissez l'URL de l'API HouseFlow et une clé API créée dans HouseFlow.",
+        "data": {
+          "url": "URL de l'API",
+          "api_key": "Clé API"
+        },
+        "data_description": {
+          "url": "URL de base de l'API HouseFlow, sans /api/v1.",
+          "api_key": "Une clé ReadOnly suffit."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Clé API invalide",
+      "cannot_connect": "Connexion impossible"
+    },
+    "abort": {
+      "already_configured": "Cette connexion HouseFlow est déjà configurée"
+    }
+  }
+}
